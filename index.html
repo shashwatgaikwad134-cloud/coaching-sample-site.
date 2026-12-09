@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahyadri Science Academy, Satara (Sample Website)</title>
+  <meta name="description" content="A sample one-page website for a fictional coaching class in Satara, made to show what a coaching class website can look like.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;800&family=Noto+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    /* Apply saved theme early so the page does not flash the wrong colours */
+    (function () {
+      try {
+        var t = localStorage.getItem('ssa-theme');
+        if (t) document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- SAMPLE NOTICE -->
+  <div class="sample-banner" role="note">
+    <span data-i18n="banner">Sample website made to show what a coaching class site can look like. Names, batches and contact details are not real.</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a href="#top" class="brand" aria-label="Sahyadri Science Academy home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 28" width="40" height="28"><path d="M0 28 L13 8 L20 17 L27 4 L40 28 Z" fill="currentColor"/><circle cx="31" cy="7" r="3.2" class="brand-sun"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">Sahyadri Science Academy</span>
+          <span class="brand-place" data-i18n="brandPlace">Satara · Sample</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button type="button" class="pill-btn" id="langToggle" aria-label="Switch language to Marathi">मराठी</button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to dark mode">
+          <span class="icon-moon" aria-hidden="true">☾</span><span class="icon-sun" aria-hidden="true">☀</span>
+        </button>
+      </div>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#courses" data-i18n="navCourses">Courses</a>
+        <a href="#why" data-i18n="navWhy">Why us</a>
+        <a href="#faculty" data-i18n="navFaculty">Faculty</a>
+        <a href="#faq" data-i18n="navFaq">Fees &amp; FAQ</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow" data-i18n="heroEyebrow">Class 10 · Class 11–12 Science · NEET / MHT-CET</p>
+        <h1 data-i18n="heroTitle">Strong basics today. Confident results tomorrow.</h1>
+        <p class="hero-sub" data-i18n="heroSub">Science coaching in Satara with small batches, a test every week, and teachers who keep explaining until it makes sense.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary wa-link" href="https://wa.me/910000000000?text=Hello%2C%20I%20would%20like%20to%20know%20about%20admission%20and%20batch%20timings%20at%20Sahyadri%20Science%20Academy." target="_blank" rel="noopener">
+            <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-4.5 3.5V17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z" fill="currentColor"/></svg>
+            <span data-i18n="ctaWhatsapp">Enquire on WhatsApp</span>
+          </a>
+          <a class="btn btn-ghost" href="#courses" data-i18n="ctaCourses">See courses &amp; timings</a>
+        </div>
+        <ul class="hero-chips">
+          <li data-i18n="chip1">Max 30 students per batch</li>
+          <li data-i18n="chip2">Free demo lecture</li>
+          <li data-i18n="chip3">English &amp; Marathi medium</li>
+        </ul>
+      </div>
+      <!-- The signature visual: a rising sun behind layered Sahyadri hills -->
+      <span class="sun" aria-hidden="true"></span>
+      <svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+        <path class="hill hill-3" d="M0 170 L140 95 L250 150 L380 60 L520 140 L640 85 L790 155 L930 70 L1070 140 L1210 90 L1340 150 L1440 110 L1440 260 L0 260 Z"/>
+        <path class="hill hill-2" d="M0 200 L120 150 L260 190 L420 120 L560 185 L720 135 L880 195 L1030 130 L1190 190 L1330 145 L1440 180 L1440 260 L0 260 Z"/>
+        <path class="hill hill-1" d="M0 230 L180 195 L360 225 L540 190 L760 228 L960 196 L1160 230 L1320 205 L1440 222 L1440 260 L0 260 Z"/>
+      </svg>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="section">
+      <div class="wrap">
+        <p class="section-tag"><span class="tag-num">01</span> <span data-i18n="coursesTag">Courses</span></p>
+        <h2 data-i18n="coursesTitle">Courses and batch timings</h2>
+        <p class="section-note" data-i18n="coursesNote">Sample batches for this demo. A real class would list its own.</p>
+
+        <div class="cards">
+          <article class="card course">
+            <h3 data-i18n="c1Title">Class 10 (SSC Board)</h3>
+            <p data-i18n="c1Desc">Science and Maths for the board exam, chapter by chapter, with a full revision plan from January.</p>
+            <table class="batches">
+              <thead><tr><th data-i18n="thBatch">Batch</th><th data-i18n="thDays">Days</th><th data-i18n="thTime">Time</th></tr></thead>
+              <tbody>
+                <tr><td data-i18n="bMorning">Morning</td><td data-i18n="dMonSat">Mon–Sat</td><td data-i18n="t1">7:00 – 9:00 AM</td></tr>
+                <tr><td data-i18n="bEvening">Evening</td><td data-i18n="dMonSat">Mon–Sat</td><td data-i18n="t2">5:30 – 7:30 PM</td></tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="card course course-featured">
+            <h3 data-i18n="c2Title">Class 11–12 Science</h3>
+            <p data-i18n="c2Desc">Physics, Chemistry, Biology and Maths for the HSC board, with regular practice for entrance-style questions.</p>
+            <table class="batches">
+              <thead><tr><th data-i18n="thBatch">Batch</th><th data-i18n="thDays">Days</th><th data-i18n="thTime">Time</th></tr></thead>
+              <tbody>
+                <tr><td data-i18n="bMorning">Morning</td><td data-i18n="dMonSat">Mon–Sat</td><td data-i18n="t3">6:30 – 9:30 AM</td></tr>
+                <tr><td data-i18n="bEvening">Evening</td><td data-i18n="dMonSat">Mon–Sat</td><td data-i18n="t4">4:00 – 7:00 PM</td></tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="card course">
+            <h3 data-i18n="c3Title">NEET / MHT-CET Foundation</h3>
+            <p data-i18n="c3Desc">Concept building and MCQ practice for students who want to start entrance preparation early.</p>
+            <table class="batches">
+              <thead><tr><th data-i18n="thBatch">Batch</th><th data-i18n="thDays">Days</th><th data-i18n="thTime">Time</th></tr></thead>
+              <tbody>
+                <tr><td data-i18n="bWeekend">Weekend</td><td data-i18n="dSatSun">Sat–Sun</td><td data-i18n="t5">9:00 AM – 1:00 PM</td></tr>
+                <tr><td data-i18n="bTest">Test series</td><td data-i18n="dSun">Sunday</td><td data-i18n="t6">2:00 – 5:00 PM</td></tr>
+              </tbody>
+            </table>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY JOIN -->
+    <section id="why" class="section section-tint">
+      <div class="wrap">
+        <p class="section-tag"><span class="tag-num">02</span> <span data-i18n="whyTag">Why join us</span></p>
+        <h2 data-i18n="whyTitle">Four reasons parents choose a class like this</h2>
+        <ul class="why-grid">
+          <li class="why-item">
+            <span class="why-icon" aria-hidden="true">30</span>
+            <h3 data-i18n="w1Title">Small batches</h3>
+            <p data-i18n="w1Desc">No more than 30 students, so every student can ask questions.</p>
+          </li>
+          <li class="why-item">
+            <span class="why-icon" aria-hidden="true">✎</span>
+            <h3 data-i18n="w2Title">Weekly tests</h3>
+            <p data-i18n="w2Desc">A short test every week, with marks shared with parents.</p>
+          </li>
+          <li class="why-item">
+            <span class="why-icon" aria-hidden="true">?</span>
+            <h3 data-i18n="w3Title">Daily doubt time</h3>
+            <p data-i18n="w3Desc">A teacher stays for 30 minutes after each batch to clear doubts.</p>
+          </li>
+          <li class="why-item">
+            <span class="why-icon" aria-hidden="true">अ</span>
+            <h3 data-i18n="w4Title">Notes in two languages</h3>
+            <p data-i18n="w4Desc">Key ideas explained in English and Marathi, so nothing is lost.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FACULTY -->
+    <section id="faculty" class="section">
+      <div class="wrap">
+        <p class="section-tag"><span class="tag-num">03</span> <span data-i18n="facTag">Faculty</span></p>
+        <h2 data-i18n="facTitle">Meet the teachers</h2>
+        <p class="section-note" data-i18n="facNote">Made-up teachers for this sample.</p>
+        <div class="faculty-grid">
+          <article class="teacher">
+            <span class="initials" aria-hidden="true">RP</span>
+            <h3 data-i18n="f1Name">Rohan Patil</h3>
+            <p class="teacher-subject" data-i18n="f1Sub">Physics</p>
+            <p data-i18n="f1Desc">12 years of teaching. Explains numericals step by step.</p>
+          </article>
+          <article class="teacher">
+            <span class="initials initials-2" aria-hidden="true">SJ</span>
+            <h3 data-i18n="f2Name">Snehal Jadhav</h3>
+            <p class="teacher-subject" data-i18n="f2Sub">Chemistry</p>
+            <p data-i18n="f2Desc">9 years of teaching. Turns reactions into easy patterns.</p>
+          </article>
+          <article class="teacher">
+            <span class="initials initials-3" aria-hidden="true">VM</span>
+            <h3 data-i18n="f3Name">Vikram More</h3>
+            <p class="teacher-subject" data-i18n="f3Sub">Biology &amp; Maths</p>
+            <p data-i18n="f3Desc">10 years of teaching. Uses diagrams for every chapter.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEES & FAQ -->
+    <section id="faq" class="section section-tint">
+      <div class="wrap narrow">
+        <p class="section-tag"><span class="tag-num">04</span> <span data-i18n="faqTag">Fees &amp; FAQ</span></p>
+        <h2 data-i18n="faqTitle">Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary data-i18n="q1">What are the fees?</summary>
+            <p data-i18n="a1">Sample figures: Class 10 – ₹18,000 a year, Class 11–12 Science – ₹32,000 a year, NEET / MHT-CET Foundation – ₹24,000 a year. Fees can be paid in three instalments.</p>
+          </details>
+          <details>
+            <summary data-i18n="q2">Can my child attend a demo lecture first?</summary>
+            <p data-i18n="a2">Yes. Any student can attend one free demo lecture in their batch before taking admission. Just send us a WhatsApp message to book it.</p>
+          </details>
+          <details>
+            <summary data-i18n="q3">What if my child misses a lecture?</summary>
+            <p data-i18n="a3">Notes of every lecture are kept at the office, and the student can sit in the other batch of the same course that week to cover the topic.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP PLACEHOLDER -->
+    <section id="map" class="section">
+      <div class="wrap">
+        <p class="section-tag"><span class="tag-num">05</span> <span data-i18n="mapTag">Location</span></p>
+        <h2 data-i18n="mapTitle">Find the class</h2>
+        <div class="map-box">
+          <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+          <p class="map-title" data-i18n="mapBox">Map goes here</p>
+          <p data-i18n="mapBoxNote">On a real website, a Google Map of the class location would be shown in this box.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-dark">
+      <div class="wrap">
+        <p class="section-tag"><span class="tag-num">06</span> <span data-i18n="contactTag">Contact</span></p>
+        <h2 data-i18n="contactTitle">Talk to us about admission</h2>
+        <div class="contact-grid">
+          <a class="contact-card" href="tel:+910000000000">
+            <span class="contact-label" data-i18n="phoneLabel">Call</span>
+            <span class="contact-value">+91 00000 00000</span>
+          </a>
+          <a class="contact-card wa-link" href="https://wa.me/910000000000?text=Hello%2C%20I%20would%20like%20to%20know%20about%20admission%20and%20batch%20timings%20at%20Sahyadri%20Science%20Academy." target="_blank" rel="noopener">
+            <span class="contact-label" data-i18n="waLabel">WhatsApp</span>
+            <span class="contact-value" data-i18n="waValue">Send an enquiry</span>
+          </a>
+          <div class="contact-card">
+            <span class="contact-label" data-i18n="addrLabel">Address</span>
+            <span class="contact-value" data-i18n="addrValue">Sample address, Satara, Maharashtra</span>
+          </div>
+          <div class="contact-card">
+            <span class="contact-label" data-i18n="hoursLabel">Office hours</span>
+            <span class="contact-value" data-i18n="hoursValue">Mon–Sat, 9:00 AM – 8:00 PM</span>
+          </div>
+        </div>
+        <p class="contact-note" data-i18n="contactNote">The phone number and address are placeholders for this sample.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <svg class="hills hills-footer" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+      <path class="hill hill-2" d="M0 80 L0 50 L200 20 L380 55 L600 15 L820 50 L1040 10 L1260 45 L1440 25 L1440 80 Z"/>
+    </svg>
+    <div class="wrap footer-inner">
+      <p data-i18n="footer1">Sahyadri Science Academy is a fictional name used for this sample website.</p>
+      <p data-i18n="footer2">Built as a demo for coaching classes and tutors in Satara.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button (handy on phones) -->
+  <a class="float-wa wa-link" href="https://wa.me/910000000000?text=Hello%2C%20I%20would%20like%20to%20know%20about%20admission%20and%20batch%20timings%20at%20Sahyadri%20Science%20Academy." target="_blank" rel="noopener" aria-label="Enquire on WhatsApp" data-i18n-aria="ctaWhatsapp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H9l-4.5 3.5V17H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z" fill="currentColor"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
